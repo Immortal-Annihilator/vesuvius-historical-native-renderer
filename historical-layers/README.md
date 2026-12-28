@@ -1,6 +1,6 @@
 # Historical CT layers for existing ink models
 
-Private evaluation kit · 27 December 2026 · Apple Silicon · Local CPU
+27 December 2026 · Apple Silicon · Local CPU
 
 This standalone command recovers historical layer inputs from a local CT array and a matching chart. It uses the installed VC Reader shared library for Zarr, tifxyz, trilinear sampling and TIFF output. The opt-in historical geometry and byte rule follow [the producer](https://github.com/ScrollPrize/villa/tree/87757aa400e795582c5bb4203386d62fc1246373) and [earlier public work](https://github.com/ScrollPrize/villa/issues/3093#issuecomment-7952884080). The [reported input shift](https://github.com/ScrollPrize/villa/issues/3093) motivates this command. A separate patch for the full Villa CLI remains unbuilt.
 
@@ -42,6 +42,6 @@ For PHerc1447 w060 use the **intermediate** flattened mesh and corresponding nat
 | PHerc0211 20250821151803, 20261028201525-crop1711-lines123-v9 | 480 × 320, flipped 28 | 4,300,800 / 4,300,800 | 4,286,519 / 4,300,800 |
 | PHerc1447 20250521151220, 20260928183144-w060 | 256 × 256, forward 24 | 1,572,864 / 1,572,864 | 196,051 / 196,608 |
 
-Both real comparisons use one previously exposed field each. The second has only layers 00, 12 and 23 as published references. The other 21 have a component comparison only. The first field uses a 0.05 pitch at 9.362 µm and the second uses 0.25 at 8.64 µm. Historical normals change discontinuously. Use this for reproducing inputs only. No better legibility, new letters, physical ownership or valid inference for the raw 3D prize follows.
+Both real comparisons use one previously exposed field each. The second has only layers 00, 12 and 23 as published references. The other 21 have a component comparison only. The first field uses a 0.05 pitch at 9.362 µm and the second uses 0.25 at 8.64 µm. Historical normals change discontinuously. Use the historical convention to reproduce model inputs.
 
-[Header provenance](headers.json) · [Villa license](VILLA-LICENSE.txt) · [JSON license](JSON-LICENSE.txt) · [Reproduction code](src/checked.cpp) · [Geometry](src/LegacyInk.hpp). Keep private pending approval.
+[Header provenance](headers.json) · [Villa license](VILLA-LICENSE.txt) · [JSON license](JSON-LICENSE.txt) · [Reproduction code](src/checked.cpp) · [Geometry](src/LegacyInk.hpp).
